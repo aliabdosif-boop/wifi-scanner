@@ -31,7 +31,7 @@ jobs:
 
       - name: Add packages
         working-directory: app
-        run: flutter pub add network_info_plus lan_scanner permission_handler
+        run: flutter pub add network_info_plus lan_scanner permission_handler path_provider share_plus:^10.1.4
 
       - name: Add Android permissions
         working-directory: app
